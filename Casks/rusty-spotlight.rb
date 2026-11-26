@@ -1,8 +1,8 @@
 # The Homebrew cask. scripts/release.sh fills in the version and checksum and
 # puts the result in github.com/blackkspydo/homebrew-tap as Casks/rusty-spotlight.rb.
 cask "rusty-spotlight" do
-  version "0.1.0"
-  sha256 "4077a3908df0ed682570bf4c371156134c8bc6af22d834c6991d52e0968276d2"
+  version "0.1.1"
+  sha256 "7e03affb912e45df8ae6d980e09bb752f7a34f34ade2bc6248d3aceaf3740191"
 
   url "https://github.com/blackkspydo/rusty-spotlight/releases/download/v#{version}/Rusty-Spotlight-#{version}.zip"
   name "Rusty Spotlight"
@@ -14,7 +14,7 @@ cask "rusty-spotlight" do
     strategy :github_latest
   end
 
-  depends_on macos: :tahoe
+  depends_on macos: :sonoma
 
   app "Rusty Spotlight.app"
 
@@ -27,6 +27,8 @@ cask "rusty-spotlight" do
   ]
 
   caveats <<~EOS
+    This build targets macOS 14 and later. Runtime testing on Sonoma is pending.
+
     Open Rusty Spotlight once from Applications; it then opens at login.
     Option-Space opens it until you choose another shortcut in Settings.
 
