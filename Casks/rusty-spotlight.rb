@@ -1,8 +1,8 @@
 # The Homebrew cask. scripts/release.sh fills in the version and checksum and
 # puts the result in github.com/blackkspydo/homebrew-tap as Casks/rusty-spotlight.rb.
 cask "rusty-spotlight" do
-  version "0.1.1"
-  sha256 "7e03affb912e45df8ae6d980e09bb752f7a34f34ade2bc6248d3aceaf3740191"
+  version "0.2.0"
+  sha256 "2611f1eb7961d4f4cfbbd3fd49aa1bad72b5e44adad6fd0a70919ebd021229c3"
 
   url "https://github.com/blackkspydo/rusty-spotlight/releases/download/v#{version}/Rusty-Spotlight-#{version}.zip"
   name "Rusty Spotlight"
